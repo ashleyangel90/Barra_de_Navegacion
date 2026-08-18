@@ -1,0 +1,74 @@
+body{
+    
+    background-color: oklab(79.67999999999999% -0.05438 0.16154 / 0.973);
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+
+nav{
+   
+    background-color: #5ec708;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 15px;
+}
+
+ul{
+display: flex;
+list-style: none;
+}
+
+li{
+margin-left: 25px;
+padding-right: 10px;
+}
+
+a{
+    text-decoration: none;
+}
+
+a :hover{
+    color: hsl(66, 91%, 23%);
+
+}
+
+ol{font-family: Arial, Helvetica, sans-serif;}
+
+nav{
+    display: flex;
+    align-items: center;
+    background-color: lab(61.11% -56.81 35.95);
+    padding: 0 20px;
+}
+
+nav ul li{
+    position: relative;
+}
+
+nav ul li{
+    display: block;
+    padding: 15px 20px;
+    color: hsl(0, 50%, 31%);
+    text-decoration: none;
+}
+
+nav ul.submenu{
+    display: none;
+    position: absolute;
+    top:100%; /*se coloca justo debajo de "Servicios"*/
+    left: 0;
+    background-color: hsl(0, 100%, 63%);
+    flex-direction: column;
+    min-width: 150px;
+    box-shadow: 0px 8px 16px coral(226,226,226,0.2);
+}
+
+nav ul li.dropdown:hover .submenu{
+    display: flex;
+}
+
+nav ul.submenu li a{
+    padding: 10px 15px;
+}
